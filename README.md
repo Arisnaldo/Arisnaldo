@@ -10,7 +10,7 @@
 <h3 align="center">Computer Science Student 👨‍💻</h3>
 
 <p align="center">
-  Currently in the <strong>3rd semester</strong> of Computer Science, with an expected graduation in <strong>2029</strong>.
+  Currently in the <strong>5rd semester</strong> of Computer Science, with an expected graduation in <strong>2029</strong>.
 </p>
 
 <p align="center">
